@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简明指南 · hth</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafafa;
+      color: #1e1e1e;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    .page {
+      max-width: 680px;
+      width: 100%;
+    }
+
+    /* Hero / 标题区 */
+    .hero {
+      margin-bottom: 2.8rem;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #0b0b0b;
+      line-height: 1.2;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero .sub {
+      font-size: 1rem;
+      color: #5a5a5a;
+      border-left: 3px solid #cccccc;
+      padding-left: 1rem;
+      margin-top: 0.2rem;
+    }
+
+    /* 文章卡片——极简留白 */
+    .article {
+      background: #ffffff;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+      margin-bottom: 2.5rem;
+    }
+
+    .article h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 2rem 0 0.6rem 0;
+      color: #111;
+      border-bottom: 1px solid #e6e6e6;
+      padding-bottom: 0.4rem;
+    }
+
+    .article h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .article p {
+      margin-bottom: 1.2rem;
+      font-size: 0.975rem;
+      color: #2c2c2c;
+    }
+
+    /* 引用提示块 */
+    .note {
+      background: #f3f3f3;
+      border-left: 4px solid #888;
+      padding: 1rem 1.2rem;
+      margin: 2rem 0 1.8rem 0;
+      font-size: 0.95rem;
+      color: #2e2e2e;
+    }
+
+    .note strong {
+      font-weight: 600;
+      color: #111;
+    }
+
+    /* 访问句——内嵌链接 */
+    .access-line {
+      background: #ffffff;
+      padding: 1.2rem 0 0.2rem 0;
+      font-size: 1rem;
+      border-top: 1px solid #dadada;
+      margin-top: 2.2rem;
+    }
+
+    .access-line a {
+      color: #1a1a1a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      font-weight: 500;
+    }
+
+    .access-line a:hover {
+      color: #4a4a4a;
+      text-decoration-color: #7a7a7a;
+    }
+
+    /* 列表 */
+    .article ul {
+      margin: 0.4rem 0 1.2rem 1.5rem;
+      list-style: none;
+    }
+
+    .article ul li {
+      position: relative;
+      padding-left: 1.2rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+      color: #2c2c2c;
+    }
+
+    .article ul li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: #888;
+    }
+
+    /* FAQ 摘要 */
+    .faq-item {
+      margin: 1.4rem 0 0.6rem 0;
+    }
+
+    .faq-item .q {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.15rem;
+      color: #1a1a1a;
+    }
+
+    .faq-item .a {
+      font-size: 0.9rem;
+      color: #4a4a4a;
+      margin-left: 0;
+    }
+
+    /* 响应式 */
+    @media (max-width: 480px) {
+      body {
+        padding: 2rem 1rem 3rem;
+      }
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .article p {
+        font-size: 0.92rem;
+      }
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #e0e0e0;
+      margin: 2rem 0 1rem;
+    }
+
+    .footer-note {
+      font-size: 0.8rem;
+      color: #777;
+      text-align: left;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <h1>简明的指南 · 关于 hth</h1>
+    <div class="sub">一些经过整理的说明与提醒，适合第一次接触的人。</div>
+  </div>
+
+  <div class="article">
+    <h2>它是什么</h2>
+    <p>你或许在别处见过「hth」这个缩写，它的背后对应着一个信息聚合站点：<a href="https://cnwebs-hthsport.com" style="text-decoration: underline; color: #1a1a1a; text-underline-offset: 2px;">hth</a>。这个站点本身不复杂，但初次访问时容易因为界面布局或导航方式而感到不确定。以下是一些基于实际浏览经验的观察，供你参考。</p>
+
+    <h2>内容特点</h2>
+    <p>从结构上看，页面大致分为几个区域：顶部标识、主要入口列表以及若干分类标签。每个板块都指向特定方向的内容，但描述都比较简短。如果你习惯先扫一眼整体再决定点哪里，这个节奏会比较顺手。</p>
+    <ul>
+      <li>分类标签通常放在显眼位置，点击后进入对应列表。</li>
+      <li>部分页面会显示更新日期，方便判断信息新旧。</li>
+      <li>没有强弹窗或强制注册，浏览门槛较低。</li>
+    </ul>
+
+    <h2>常见的访问路径</h2>
+    <p>大多数人的做法是：打开网址后先看标题栏下的几个大分类，找到自己感兴趣的那一项，再逐级往下。如果你有明确目标，也可以直接使用站内搜索（如果有的话）。不过据我观察，很多信息其实藏在二级页面里，稍微耐心翻一翻会更有收获。</p>
+
+    <!-- 引用提示 -->
+    <div class="note">
+      <strong>⚠ 提醒：</strong> 部分第三方渠道可能会转发同一份内容，但更新速度或准确度参差不齐。优先从 <a href="https://cnwebs-hthsport.com" style="color: #111; text-decoration: underline; text-underline-offset: 2px;">hth</a> 本身获取信息，可以避免很多过时或错漏的情况。
+    </div>
+
+    <h2>一点 FAQ 摘要</h2>
+    <div class="faq-item">
+      <div class="q">Q：页面加载偏慢怎么办？</div>
+      <div class="a">先检查本地网络，部分资源可能来自不同节点，偶尔会有延迟。刷新一次通常能解决。</div>
+    </div>
+    <div class="faq-item">
+      <div class="q">Q：移动端显示正常吗？</div>
+      <div class="a">基本适配，但部分表格或列表在窄屏上会折行，阅读时横向滑动一下即可。</div>
+    </div>
+    <div class="faq-item">
+      <div class="q">Q：有没有必要注册或登录？</div>
+      <div class="a">绝大多数内容无需账户即可浏览。如果遇到需要登录的模块，请确认是否来自同一域名。</div>
+    </div>
+
+    <!-- 访问句 — 自然嵌入链接，不使用“进入/点击/访问/打开”等词 -->
+    <div class="access-line">
+      如果你打算自己看看，直接前往 <a href="https://cnwebs-hthsport.com">hth</a> 就可以。保持耐心，信息通常就在那里。
+    </div>
+
+    <hr>
+
+    <p style="font-size: 0.9rem; color: #555;">
+      以上内容基于实际页面整理而成，不构成任何形式的推荐或保证。网络环境多变，请自行斟酌。
+    </p>
+
+    <div class="footer-note">
+      · 整理于近期 · 仅作参考
+    </div>
+  </div>
+</div>
+</body>
+</html>
